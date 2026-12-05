@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-05",
+  "project": "Java Access Control Demo",
+  "java": "Temurin 21.0.13.1",
+  "maven": "3.9.11",
+  "spring_boot": "4.1.0",
+  "command": "mvn -o -B -ntp clean verify",
+  "status": "PASS",
+  "tests": {
+    "tests": "10",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "14.531"
+  },
+  "nominal_cases": [
+    "duplicateInventoryRegistrationKeepsOriginalQuantity",
+    "administratorCanReadTheInventorySummary",
+    "authorizedRolesCanReadInventory(String)[1]",
+    "authorizedRolesCanReadInventory(String)[2]",
+    "authorizedRolesCanReadInventory(String)[3]",
+    "ordinaryRoleClaimsMapToExpectedAuthorities(String)[1]",
+    "ordinaryRoleClaimsMapToExpectedAuthorities(String)[2]",
+    "ordinaryRoleClaimsMapToExpectedAuthorities(String)[3]",
+    "authorizedRolesCanRegisterAndReadInventory(String)[1]",
+    "authorizedRolesCanRegisterAndReadInventory(String)[2]"
+  ],
+  "coverage": {
+    "INSTRUCTION": {
+      "covered": 233,
+      "missed": 5,
+      "percent": 97.9
+    },
+    "BRANCH": {
+      "covered": 2,
+      "missed": 0,
+      "percent": 100.0
+    },
+    "LINE": {
+      "covered": 42,
+      "missed": 2,
+      "percent": 95.45
+    },
+    "COMPLEXITY": {
+      "covered": 23,
+      "missed": 1,
+      "percent": 95.83
+    },
+    "METHOD": {
+      "covered": 22,
+      "missed": 1,
+      "percent": 95.65
+    },
+    "CLASS": {
+      "covered": 8,
+      "missed": 0,
+      "percent": 100.0
+    }
+  },
+  "source_manifest_sha256": {
+    "src/main/java/com/sergiotejeri/accessdemo/AccessDemoApplication.java": "8917076cbad6c62ee15a64d705e1fad5af5c2bce40439194be4900d66b0bb117",
+    "src/main/java/com/sergiotejeri/accessdemo/inventory/CreateInventoryItem.java": "d9187122c95d93eb2e7dfd05db17144d240d2759c7669b296e4e9a086c456ec6",
+    "src/main/java/com/sergiotejeri/accessdemo/inventory/DuplicateItemException.java": "9d0a881b505eb054bf0db99eb5d319cb7b24b327e9aad4c96ced1c203651864f",
+    "src/main/java/com/sergiotejeri/accessdemo/inventory/InventoryController.java": "686dd8ae5618ba3b1f9c909aaf34cced214b476b594d58489d722521a5caa1e1",
+    "src/main/java/com/sergiotejeri/accessdemo/inventory/InventoryItem.java": "3816af25518e5c60760863a0d4e40b7307f482dba3ffd896144d60670b350808",
+    "src/main/java/com/sergiotejeri/accessdemo/inventory/InventoryService.java": "b650faac519909b627d2607c3b97f4f3d25932d3a9162f8652fb924ef8f2de2c",
+    "src/main/java/com/sergiotejeri/accessdemo/inventory/InventorySummary.java": "c67004fd3e829190858450669fb4e02f23f3d49b634eb4933e085912edd61a52",
+    "src/main/java/com/sergiotejeri/accessdemo/security/SecurityConfiguration.java": "a563e782222f0cad4007a5f9817d4b3d8cde4be98dc5e6ecea95d4d965e35969",
+    "src/main/resources/application.yml": "0a3400212e141ff6e55d70db9d597ca18fd0cdc94a47019afc4205ab78a770c5",
+    "src/test/java/com/sergiotejeri/accessdemo/AccessControlNominalTest.java": "2c3813d9fc6bb1b81187a90cdb294ea7832ae7d35242ae7929282c7e725db430",
+    "src/test/resources/mockito-extensions/org.mockito.plugins.MockMaker": "8eca853a5a457f17e0479b71dfbe95f2a13aff9eeff250261ecdc8ca9b847a6a",
+    "pom.xml": "74462fb8600ce4b5daaa0144aee7b1b84b41519c769eda12a6cf98658470e637"
+  },
+  "reports_sha256": {
+    "jacoco.xml": "c6f670a9a39eff09fa8d4fe234107d3b338f03a92980425282a4b6457120cd9d",
+    "surefire.xml": "87154f75fa462c58b281b0a8422768904e943851d92ffe8be0bb641d1f8990d8",
+    "build_log": "33d559b7a3556aca566d610911d6d892e51544e1754f67a5db84826ecac6946a",
+    "jar": "a2bc9c69fd0d25c06a83b0a4c5e6e1777e189e12929d4a47e60ebabbcc3fb90b"
+  },
+  "limitations": "MockMvc authenticated synthetic identities and converter; no real IdP, cryptographic validation of tokens or live HTTP. No Sonar analysis executed. No production, no employer code, no secrets."
+}

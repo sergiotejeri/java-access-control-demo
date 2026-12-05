@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: java-access-control-demo
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: ${ACCESS_DEMO_ISSUER_URI:https://issuer.example.invalid}
+          audiences:
+            - ${ACCESS_DEMO_AUDIENCE:access-demo-api}
+
+server:
+  address: 127.0.0.1
+  port: ${ACCESS_DEMO_PORT:8080}
+  error:
+    include-message: never
+    include-stacktrace: never
+    include-binding-errors: never

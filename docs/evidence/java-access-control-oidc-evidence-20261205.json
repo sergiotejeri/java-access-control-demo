@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "date": "2026-12-05",
+  "keycloak": "26.8.2",
+  "distribution_published_sha1": "7918de2786c7db466152128bea350becbd40a58f",
+  "distribution_sha256": "dd124787283918bc597628887168333465ee2a811a389e0003569e52be7e487f",
+  "jar_sha256": "a2bc9c69fd0d25c06a83b0a4c5e6e1777e189e12929d4a47e60ebabbcc3fb90b",
+  "integration_script_sha256": {
+    "integration/run_local_oidc.py": "bf68d7a66c33fa1d142db8e24d5d6838f8a67db187535568e3f6cdc3dd75f20b",
+    "integration/run_native_oidc.py": "37b0796159f969a8f0662139a4bc5333ccda9b6a6c50cf1e2cdd094df80e7bdd"
+  },
+  "cases": [
+    {
+      "role": "VIEWER",
+      "operation": "List synthetic inventory",
+      "status": "PASS"
+    },
+    {
+      "role": "OPERATOR",
+      "operation": "Create synthetic item",
+      "status": "PASS"
+    },
+    {
+      "role": "ADMIN",
+      "operation": "Read synthetic summary",
+      "status": "PASS"
+    }
+  ],
+  "issuer": "private loopback Keycloak, ephemeral in-memory realm",
+  "flow": "OAuth2 client_credentials, valid signed JWT, issuer and audience validation by Spring Resource Server",
+  "cleanup": "Temporary realm JSON absent, both loopback ports closed, script removed process groups; service credentials not persisted to report",
+  "log_sha256": "f72f71a68202ba4b52177270c486875513366f0ee81878a4162e9b8a87a725c8",
+  "limits": "Three legitimate service-account journeys, not interactive human federation or penetration testing; no production or real data."
+}
